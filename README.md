@@ -1,2 +1,2 @@
-# chireva-website
+# chireva
 Premium Digital Gift Platform
